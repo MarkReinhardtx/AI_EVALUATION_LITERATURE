@@ -4,4 +4,5 @@ __pycache__/
 *.pyc
 .env
 node_modules/
+AI_EVALUATION_CRITERIA.md
 AI_EVALUATION_APPROACHES.md
